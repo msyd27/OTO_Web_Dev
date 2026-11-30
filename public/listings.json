@@ -20,6 +20,22 @@
     "available": "Open",
     "approved": false
   },
+    {
+    "title": "Fowler Place Musallah",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
+    "address": "1970 Fowler Dr",
+    "category": "Taraweeh",
+    "city": "Mississauga",
+    "notes": "",
+    "attendance": "15-20",
+    "accommodations": "",
+    "startDate": "",
+    "endDate": "",
+    "contactNumber": "",
+    "contactEmail": "",
+    "available": "Open",
+    "approved": true
+  },
   {
     "title": "Gananoque Dr Musallah",
     "description": "Huffadh needed for general Taraweeh",
