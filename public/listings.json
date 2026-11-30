@@ -38,7 +38,7 @@
   },
   {
     "title": "Gananoque Dr Musallah",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
     "address": "2779 Gananoque Drive",
     "category": "Taraweeh",
     "city": "Mississauga",
@@ -54,7 +54,7 @@
   },
   {
     "title": "House by Whites & Kingston",
-    "description": "Huffadh needed for 10-day Taraweeh",
+    "description": "Huffadh needed for 10-day Taraweeh (20 rakaats)",
     "address": "",
     "category": "Taraweeh",
     "city": "Pickering",
@@ -86,7 +86,7 @@
   },
   {
     "title": "East Gwillimbury Islamic Centre",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
     "address": "1914 Mt Albert Rd, East Gwillimbury, ON L0G 1V0",
     "category": "Taraweeh",
     "city": "East Gwillimbury",
@@ -102,7 +102,7 @@
   },
   {
     "title": "71 Musalla",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
     "address": "71 Thorncliffe Park Dr",
     "category": "Taraweeh",
     "city": "Toronto",
@@ -118,7 +118,7 @@
   },
   {
     "title": "MAC - Islamic Centre of Waterloo",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (8 rakaats)",
     "address": "510 Erbsville Rd, Waterloo, ON N2J 3Z4",
     "category": "Taraweeh",
     "city": "Waterloo",
@@ -150,7 +150,7 @@
   },
   {
     "title": "Waterdown Muslim Community Centre (WMCC)",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (8 rakaats)",
     "address": "211 Mill St N, Hamilton, ON L0R 2H0",
     "category": "Taraweeh",
     "city": "Waterdown",
@@ -166,7 +166,7 @@
   },
   {
     "title": "Regina City Jamia Masjid",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (8 rakaats)",
     "address": "1910 McIntyre Street, Regina, SK S4P 2R3",
     "category": "Taraweeh",
     "city": "Regina, SK",
@@ -198,7 +198,7 @@
   },
   {
     "title": "Jamia Masjid Ali (Ahle Sunnah Wal Jammah)",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
     "address": "1349 Buckhorn Rd, Lakefield, ON K0L 2H0",
     "category": "Taraweeh",
     "city": "Peterborough / Lakefield",
@@ -230,7 +230,7 @@
   },
   {
     "title": "Taaseen Musallah",
-    "description": "Huffadh needed for general Taraweeh",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats)",
     "address": "54 Chesterwood Cres, Brampton, ON L6Y 0Z4",
     "category": "Taraweeh",
     "city": "Brampton",
@@ -262,7 +262,7 @@
   },
   {
     "title": "University of Toronto Scarborough Campus (UTSC) Musallah",
-    "description": "Huffadh needed for general Taraweeh & Jummah",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats) & Jummah",
     "address": "1265 Military Trail, Toronto, ON M1C 1A4",
     "category": "Taraweeh",
     "city": "Scarborough",
