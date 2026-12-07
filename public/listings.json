@@ -20,6 +20,22 @@
     "available": "Open",
     "approved": false
   },
+  {
+    "title": "Islamic Forum of Canada",
+    "description": "Huffadh needed for general Taraweeh (20 rakaats) and/or Tahajjud",
+    "address": "200 Advance Blvd, Brampton, ON L6T 4V4",
+    "category": "Taraweeh",
+    "city": "Brampton",
+    "notes": "Local Hafidh is preferred",
+    "attendance": "120",
+    "accommodations": "",
+    "startDate": "",
+    "endDate": "",
+    "contactNumber": "",
+    "contactEmail": "",
+    "available": "Open",
+    "approved": true
+  },
     {
     "title": "Fowler Place Musallah",
     "description": "Huffadh needed for general Taraweeh (20 rakaats)",
