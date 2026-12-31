@@ -404,6 +404,22 @@
     "available": "Open",
     "approved": true
   },
+    {
+    "title": "Masjid Al Husain",
+    "description": "Huffadh needed for general Taraweeh (20 Rakaats)",
+    "address": "3080 Patrick St, Fordwich, ON N0G 1V0",
+    "category": "Taraweeh",
+    "city": "Fordwich - North of Waterloo",
+    "notes": "Huffadh should have good fluency and Tajweed, and should be looking to lead upwards of 12 rakaats.",
+    "attendance": "50",
+    "accommodations": "Food & Lodging",
+    "startDate": "",
+    "endDate": "",
+    "contactNumber": "",
+    "contactEmail": "",
+    "available": "Open",
+    "approved": false
+  },
   {
     "_SECTION": "==================== [ARCHIVE: LAST YEAR'S LISTINGS] ====================",
     "_NOTE": "All listings below are from last year. They are preserved for reference with 'approved': false and 'archived': true.",
